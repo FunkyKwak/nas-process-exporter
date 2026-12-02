@@ -1,0 +1,13 @@
+  nas-process-exporter:
+    build:
+      context: ./nas-process-exporter
+    container_name: nas-process-exporter
+    restart: unless-stopped
+    ports:
+      - "9105:9105"
+    volumes:
+      - /proc:/host/proc:ro
+      - ./nas-process-exporter/config.json:/app/config.json:ro
+    pid: host
+    security_opt:
+      - no-new-privileges:true
