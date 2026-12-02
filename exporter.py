@@ -1,5 +1,3 @@
-
-cat > exporter.py <<'PY'
 #!/usr/bin/env python3
 
 import os
@@ -180,4 +178,5 @@ if __name__ == "__main__":
     while True:
         collect()
         time.sleep(INTERVAL)
-PY
+
+
